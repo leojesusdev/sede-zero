@@ -8,7 +8,7 @@ import 'dart:io';
 class AdUnits {
   AdUnits._();
 
-  static const bool useProductionIds = false;
+  static const bool useProductionIds = true;
 
   // IDs oficiais de teste do Google AdMob (Android)
   static const String _testBannerAndroid =
@@ -18,13 +18,13 @@ class AdUnits {
   static const String _testRewardedAndroid =
       'ca-app-pub-3940256099942544/5224354917';
 
-  // Substitua pelos seus IDs reais de produção antes de lançar na Play Store
+  // IDs reais de produção do Google AdMob — Sede Zero
   static const String _prodBannerAndroid =
-      'ca-app-pub-3940256099942544/6300978111';
+      'ca-app-pub-6609489175252544/3849085289';
   static const String _prodInterstitialAndroid =
-      'ca-app-pub-3940256099942544/1033173712';
+      'ca-app-pub-6609489175252544/1462208055';
   static const String _prodRewardedAndroid =
-      'ca-app-pub-3940256099942544/5224354917';
+      'ca-app-pub-6609489175252544/6883597683';
 
   static String get bannerAdUnitId {
     if (Platform.isAndroid) {

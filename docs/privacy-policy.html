@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Sede Zero</title>
+  <style>
+    :root {
+      --primary: #0284C7;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+    }
+    .lang-bar {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+      margin-bottom: 16px;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; color: var(--primary); }
+    h2 { font-size: 1.15rem; margin-top: 24px; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+    a { color: var(--primary); }
+    section[data-lang] { display: none; }
+    section[data-lang].active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-bar">
+      <button class="lang-btn active" onclick="setLang('pt', this)">PT</button>
+      <button class="lang-btn" onclick="setLang('en', this)">EN</button>
+      <button class="lang-btn" onclick="setLang('es', this)">ES</button>
+    </div>
+
+    <!-- PORTUGUÊS -->
+    <section data-lang="pt" class="active">
+      <h1>Política de Privacidade — Sede Zero</h1>
+      <p class="meta">Última atualização: Dezembro de 2026 · Pacote: <code>com.sedezero.app</code></p>
+
+      <p>O aplicativo <strong>Sede Zero</strong> respeita a sua privacidade. Esta política explica como os dados são tratados durante o uso do aplicativo.</p>
+
+      <h2>1. Dados armazenados localmente (Offline-First)</h2>
+      <p>O Sede Zero não exige login, cadastro ou criação de conta. Todas as informações inseridas por você — como peso, nível de atividade, horários de acordar/dormir, meta diária de água, histórico de consumo e preferências visuais — são armazenadas <strong>exclusivamente no seu dispositivo</strong> e nunca são enviadas para servidores próprios do desenvolvedor.</p>
+
+      <h2>2. Notificações locais</h2>
+      <p>Os lembretes de hidratação são agendados localmente no próprio aparelho. Nenhum dado pessoal ou token de notificação remota é coletado ou compartilhado.</p>
+
+      <h2>3. Anúncios (Google AdMob)</h2>
+      <p>Para manter o aplicativo gratuito, o Sede Zero exibe anúncios por meio do <strong>Google AdMob</strong> (Google LLC). O SDK do AdMob pode coletar automaticamente identificadores de publicidade do dispositivo (Advertising ID), endereço IP aproximado e dados de interação com anúncios para exibição, medição e prevenção de fraudes.</p>
+      <p>Você pode saber mais sobre como o Google utiliza dados em: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a> e <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Como o Google usa dados de parceiros</a>.</p>
+
+      <h2>4. Exclusão de dados</h2>
+      <p>Como seus registros de hidratação ficam salvos apenas no seu aparelho, você pode redefinir os dados do dia nas configurações do app ou apagar todos os dados a qualquer momento desinstalando o aplicativo ou limpando o armazenamento nas configurações do Android.</p>
+
+      <h2>5. Crianças</h2>
+      <p>O Sede Zero não é direcionado especificamente a menores de 13 anos e não coleta intencionalmente informações pessoais de crianças.</p>
+
+      <h2>6. Contato</h2>
+      <p>Em caso de dúvidas sobre esta Política de Privacidade, entre em contato pelo e-mail: <a href="mailto:leojesus.dev@gmail.com">leojesus.dev@gmail.com</a>.</p>
+    </section>
+
+    <!-- ENGLISH -->
+    <section data-lang="en">
+      <h1>Privacy Policy — Sede Zero</h1>
+      <p class="meta">Last updated: December 2026 · Package: <code>com.sedezero.app</code></p>
+
+      <p>The <strong>Sede Zero</strong> app respects your privacy. This policy explains how information is handled when you use the app.</p>
+
+      <h2>1. Locally stored data (Offline-First)</h2>
+      <p>Sede Zero does not require login, registration, or an account. All information you enter — such as weight, activity level, wake/sleep schedule, daily water goal, intake history, and visual preferences — is stored <strong>exclusively on your device</strong> and is never transmitted to developer-owned servers.</p>
+
+      <h2>2. Local notifications</h2>
+      <p>Hydration reminders are scheduled locally on your device. No personal data or remote push tokens are collected or shared.</p>
+
+      <h2>3. Advertising (Google AdMob)</h2>
+      <p>To keep the app free, Sede Zero displays ads using <strong>Google AdMob</strong> (Google LLC). The AdMob SDK may automatically collect device advertising identifiers (Advertising ID), approximate IP address, and ad interaction data for ad delivery, measurement, and fraud prevention.</p>
+      <p>Learn more about how Google handles data at: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Technologies</a>.</p>
+
+      <h2>4. Data deletion</h2>
+      <p>Because your hydration logs are stored only on your device, you can reset today's logs inside the app settings or delete all data at any time by clearing app storage or uninstalling the app.</p>
+
+      <h2>5. Children's privacy</h2>
+      <p>Sede Zero is not specifically directed to children under 13 and does not knowingly collect personal information from children.</p>
+
+      <h2>6. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:leojesus.dev@gmail.com">leojesus.dev@gmail.com</a>.</p>
+    </section>
+
+    <!-- ESPAÑOL -->
+    <section data-lang="es">
+      <h1>Política de Privacidad — Sede Zero</h1>
+      <p class="meta">Última actualización: Diciembre de 2026 · Paquete: <code>com.sedezero.app</code></p>
+
+      <p>La aplicación <strong>Sede Zero</strong> respeta tu privacidad. Esta política explica cómo se tratan los datos al utilizar la aplicación.</p>
+
+      <h2>1. Datos almacenados localmente (Offline-First)</h2>
+      <p>Sede Zero no requiere inicio de sesión ni creación de cuenta. Toda la información que ingresas — como peso, nivel de actividad, horarios, meta diaria de agua, historial de consumo y preferencias visuales — se guarda <strong>exclusivamente en tu dispositivo</strong> y nunca se envía a servidores propios del desarrollador.</p>
+
+      <h2>2. Notificaciones locales</h2>
+      <p>Los recordatorios de hidratación se programan localmente en tu dispositivo. No se recopilan ni comparten datos personales ni tokens de notificaciones remotas.</p>
+
+      <h2>3. Anuncios (Google AdMob)</h2>
+      <p>Para mantener la aplicación gratuita, Sede Zero muestra anuncios a través de <strong>Google AdMob</strong> (Google LLC). El SDK de AdMob puede recopilar automáticamente identificadores de publicidad del dispositivo (Advertising ID), dirección IP aproximada y datos de interacción con anuncios para mostrarlos, medirlos y prevenir fraudes.</p>
+      <p>Más información en: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad de Google</a> y <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Tecnologías de Publicidad de Google</a>.</p>
+
+      <h2>4. Eliminación de datos</h2>
+      <p>Como tus registros se guardan únicamente en tu dispositivo, puedes restablecer los datos de hoy en los ajustes de la app o eliminar toda la información en cualquier momento borrando el almacenamiento de la app o desinstalándola.</p>
+
+      <h2>5. Menores</h2>
+      <p>Sede Zero no está dirigida específicamente a menores de 13 años y no recopila deliberadamente información personal de niños.</p>
+
+      <h2>6. Contacto</h2>
+      <p>Si tienes preguntas sobre esta Política de Privacidad, contáctanos en: <a href="mailto:leojesus.dev@gmail.com">leojesus.dev@gmail.com</a>.</p>
+    </section>
+  </div>
+
+  <script>
+    function setLang(lang, btn) {
+      document.querySelectorAll('section[data-lang]').forEach(s => {
+        s.classList.toggle('active', s.dataset.lang === lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>

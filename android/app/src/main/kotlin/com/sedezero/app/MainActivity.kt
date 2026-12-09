@@ -1,4 +1,4 @@
-package com.hidratese.app
+package com.sedezero.app
 
 import io.flutter.embedding.android.FlutterActivity
 

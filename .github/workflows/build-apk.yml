@@ -1,4 +1,4 @@
-name: Build APK - Sede Zero
+name: Build Release (AAB & APK) - Sede Zero
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
 
 jobs:
   build-android:
-    name: Compilar APK Release
+    name: Compilar AAB (Play Store) e APK Release
     runs-on: ubuntu-latest
 
     steps:
@@ -30,10 +30,26 @@ jobs:
       - name: Garantir estrutura Gradle e recursos padrão Android
         run: |
           if [ ! -f android/settings.gradle ]; then
-            flutter create --platforms=android --org com.hidratese --project-name hidrate_se .
-            rm -rf android/app/src/main/kotlin/com/hidratese/hidrate_se
+            flutter create --platforms=android --org com.sedezero --project-name hidrate_se .
+            rm -rf android/app/src/main/kotlin/com/sedezero/hidrate_se
             rm -f test/widget_test.dart
           fi
+
+      - name: Configurar assinatura Release (se Secrets estiverem definidos)
+        if: ${{ secrets.KEYSTORE_BASE64 != '' }}
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          echo "$KEYSTORE_BASE64" | base64 --decode > android/app/upload-keystore.jks
+          cat <<EOF > android/key.properties
+          storePassword=$STORE_PASSWORD
+          keyPassword=$KEY_PASSWORD
+          keyAlias=$KEY_ALIAS
+          storeFile=upload-keystore.jks
+          EOF
 
       - name: Instalar dependências
         run: flutter pub get
@@ -47,8 +63,21 @@ jobs:
       - name: Verificar análise estática
         run: flutter analyze
 
-      - name: Compilar APK (Release)
+      - name: Executar testes unitários
+        run: flutter test
+
+      - name: Compilar Android App Bundle (.aab para Play Store)
+        run: flutter build appbundle --release
+
+      - name: Compilar APKs (Release para testes diretos)
         run: flutter build apk --release --split-per-abi
+
+      - name: Publicar AAB (Play Store) como Artefato
+        uses: actions/upload-artifact@v4
+        with:
+          name: sede-zero-aab
+          path: build/app/outputs/bundle/release/app-release.aab
+          retention-days: 30
 
       - name: Publicar APKs como Artefatos para Download
         uses: actions/upload-artifact@v4
