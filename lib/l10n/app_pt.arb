@@ -1,0 +1,161 @@
+{
+  "@@locale": "pt",
+  "appTitle": "Sede Zero",
+  "navToday": "Hoje",
+  "navHistory": "Histórico",
+  "navSettings": "Ajustes",
+
+  "onboardingTitle": "Bem-vindo ao Sede Zero",
+  "onboardingSubtitle": "Configure sua meta em poucos segundos",
+  "onboardingProfileTitle": "Perfil rápido",
+  "onboardingWeightLabel": "Peso (kg)",
+  "onboardingActivityLabel": "Nível de atividade",
+  "activitySedentary": "Sedentário",
+  "activityModerate": "Moderado",
+  "activityIntense": "Intenso",
+  "onboardingScheduleTitle": "Rotina de horários",
+  "wakeUpLabel": "Acordar",
+  "sleepLabel": "Dormir",
+  "onboardingGoalPreviewTitle": "Meta diária sugerida",
+  "mlPerDay": "{amount} ml / dia",
+  "@mlPerDay": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "editManually": "Editar manualmente",
+  "useAutomaticGoal": "Usar cálculo automático",
+  "manualGoalHint": "Entre 500 ml e 8.000 ml",
+  "onboardingStartButton": "Começar a me hidratar",
+
+  "todayPrefix": "Hoje",
+  "streakDays": "{count, plural, =1{1 dia} other{{count} dias}}",
+  "@streakDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bottleCapacity": "Capacidade: {amount} ml",
+  "@bottleCapacity": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "remainingMl": "Faltam {amount} ml",
+  "@remainingMl": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "goalReachedBadge": "Meta atingida!",
+  "firstGlassMotivation": "Hora do primeiro copo!",
+  "quickActionOther": "+ Outro",
+  "todayRecordsTitle": "Registros de hoje",
+  "todayRecordsEmpty": "Nenhum registro ainda hoje. Toque em um atalho acima para começar!",
+  "deleteRecordTooltip": "Excluir registro",
+  "recordDeleted": "Registro removido",
+  "undo": "Desfazer",
+
+  "customIntakeTitle": "Adicionar quantidade personalizada",
+  "customIntakeHint": "Ex.: 350",
+  "customIntakeError": "Informe um valor entre 10 ml e 5.000 ml",
+  "addButton": "Adicionar",
+  "cancelButton": "Cancelar",
+  "saveButton": "Salvar",
+
+  "bottleStylesTitle": "Estilos da garrafa",
+  "bottleStylesSubtitle": "Personalize o visual da sua garrafa na tela inicial.",
+  "bottleThemeOceanName": "Clássica",
+  "bottleThemeOceanDesc": "Azul oceano padrão",
+  "bottleThemeMinimalName": "Minimalista",
+  "bottleThemeMinimalDesc": "Ciano suave translúcido",
+  "bottleThemeArcticName": "Cristal Ártico",
+  "bottleThemeArcticDesc": "Brilho glacial refrescante",
+  "bottleThemeMidnightName": "Oceano Noturno",
+  "bottleThemeMidnightDesc": "Azul profundo luminoso",
+  "bottleThemeEmeraldName": "Esmeralda Mint",
+  "bottleThemeEmeraldDesc": "Verde água energizante",
+  "adBadge": "Anúncio",
+  "unlockFreeWithAd": "Desbloquear grátis",
+  "watchAdToUnlock": "Assistir anúncio para desbloquear",
+  "applyStyleButton": "Aplicar estilo",
+  "themeUnlockedMessage": "Estilo \"{themeName}\" desbloqueado!",
+  "@themeUnlockedMessage": {
+    "placeholders": {
+      "themeName": {
+        "type": "String"
+      }
+    }
+  },
+  "adUnavailableMessage": "Anúncio indisponível no momento. Verifique sua conexão e tente novamente.",
+
+  "historyWeekTab": "Semana",
+  "historyMonthTab": "Mês",
+  "dailyAverageLabel": "Média diária",
+  "bestStreakLabel": "Melhor sequência",
+  "dailyGoalLineLabel": "Meta: {amount} ml",
+  "@dailyGoalLineLabel": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "historyEmptyMessage": "Seus registros aparecerão aqui conforme você beber água.",
+  "statusGoalMet": "Meta batida",
+  "statusPartial": "Parcial",
+  "dailySummaryTitle": "Resumo por dia",
+
+  "settingsSectionGoal": "Minha meta",
+  "settingsDailyGoal": "Meta diária",
+  "settingsDailyGoalSubtitle": "Toque para ajustar peso, atividade ou valor manual",
+  "settingsQuickShortcuts": "Atalhos rápidos",
+  "settingsQuickShortcutsSubtitle": "Personalize os 3 botões da tela inicial",
+  "settingsSectionReminders": "Lembretes inteligentes",
+  "settingsEnableNotifications": "Ativar notificações",
+  "settingsReminderInterval": "Intervalo dos lembretes",
+  "settingsPauseOnGoal": "Pausar lembretes após atingir 100% da meta",
+  "settingsPauseOnGoalSubtitle": "Retoma automaticamente no dia seguinte",
+  "settingsSectionAppearance": "Personalização, idioma e aparência",
+  "settingsLanguage": "Idioma",
+  "languageAuto": "Automático (Sistema)",
+  "languagePt": "Português",
+  "languageEn": "English",
+  "languageEs": "Español",
+  "settingsTheme": "Tema do app",
+  "themeSystem": "Sistema",
+  "themeLight": "Claro",
+  "themeDark": "Escuro",
+  "settingsBottleStyles": "Estilos da garrafa",
+  "settingsBottleStylesSubtitle": "Escolha ou desbloqueie novos visuais",
+  "settingsSectionData": "Dados",
+  "settingsResetToday": "Resetar dados de hoje",
+  "settingsResetTodayConfirmTitle": "Resetar registros de hoje?",
+  "settingsResetTodayConfirmBody": "Todos os registros de água adicionados hoje serão removidos.",
+  "resetButton": "Resetar",
+  "todayDataResetMessage": "Registros de hoje removidos.",
+
+  "interval60": "A cada 1h",
+  "interval90": "A cada 1h30",
+  "interval120": "A cada 2h",
+  "interval180": "A cada 3h",
+
+  "editGoalDialogTitle": "Ajustar meta diária",
+  "editShortcutsDialogTitle": "Personalizar atalhos rápidos",
+  "shortcutLabel": "Atalho {index} (ml)",
+  "@shortcutLabel": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  }
+}

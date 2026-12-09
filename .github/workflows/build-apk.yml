@@ -1,0 +1,58 @@
+name: Build APK - Sede Zero
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch: # Permite disparar a compilação manualmente pela aba Actions
+
+jobs:
+  build-android:
+    name: Compilar APK Release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Java (JDK 17)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Configurar Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.24.3'
+          channel: 'stable'
+          cache: true
+
+      - name: Garantir estrutura Gradle e recursos padrão Android
+        run: |
+          if [ ! -f android/settings.gradle ]; then
+            flutter create --platforms=android --org com.hidratese --project-name hidrate_se .
+            rm -rf android/app/src/main/kotlin/com/hidratese/hidrate_se
+            rm -f test/widget_test.dart
+          fi
+
+      - name: Instalar dependências
+        run: flutter pub get
+
+      - name: Gerar arquivos de localização (PT/EN/ES)
+        run: flutter gen-l10n
+
+      - name: Gerar arquivos Hive (se aplicável)
+        run: dart run build_runner build --delete-conflicting-outputs
+
+      - name: Verificar análise estática
+        run: flutter analyze
+
+      - name: Compilar APK (Release)
+        run: flutter build apk --release --split-per-abi
+
+      - name: Publicar APKs como Artefatos para Download
+        uses: actions/upload-artifact@v4
+        with:
+          name: sede-zero-apks
+          path: build/app/outputs/flutter-apk/*.apk
+          retention-days: 30
