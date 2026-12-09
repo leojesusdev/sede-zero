@@ -31,7 +31,7 @@ class AppTheme {
   AppTheme._();
 
   static ThemeData get lightTheme {
-    final colorScheme = const ColorScheme.light(
+    const colorScheme = ColorScheme.light(
       primary: AppColors.lightPrimary,
       onPrimary: Colors.white,
       primaryContainer: Color(0xFFE0F2FE),
@@ -146,7 +146,7 @@ class AppTheme {
   }
 
   static ThemeData get darkTheme {
-    final colorScheme = const ColorScheme.dark(
+    const colorScheme = ColorScheme.dark(
       primary: AppColors.darkPrimary,
       onPrimary: AppColors.darkBackground,
       primaryContainer: Color(0xFF0C4A6E),
